@@ -1,0 +1,5 @@
+Scale: 136px = 100.0m
+PPM: 1.3600
+World: 697.06m x 187.50m
+Tunnel height: 3.5m
+Generated: 2026-04-08T03:26:30.336059
